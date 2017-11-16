@@ -1,13 +1,14 @@
 The purpose of this material is to provide a step-by-step overview of some of the main techniques employed in modern network application and services. The focus here is on the Application Layer of the [Internet Protocol Suite](https://en.wikipedia.org/wiki/Internet_protocol_suite), so we assume that the reader is familiar with the main concepts of the link, network and transport layers.
 
-The first step to build a network application is the ability to establish a communication between two nodes. The [socket](Socket) is the endpoint
-> for sending or receiving data at a single node in a computer network.
+## [Sockets](Socket)
 
-Sockets allow us to send and receive data over TCP. Similarly, DatagramSockets allow us to send and receive data over UDP.
+The first step to build a network application is the ability to establish a communication between two nodes. The endpoints of such communications are [sockets](Socket) and are used
 
-[ttt](test)
+> for sending or receiving data at a single node in a computer network [wikipedia](https://en.wikipedia.org/wiki/Network_socket).
 
-## TX/RX data over a network: socket
+![](img/socket2.jpg)
+
+Sockets allow us to send and receive data over TCP, while DatagramSockets are employed for UDP.
 
 ## C/S Protocols: HTTP
 
