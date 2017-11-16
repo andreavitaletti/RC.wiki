@@ -10,7 +10,13 @@ The first step to build a network application is the ability to establish a comm
 
 Sockets allow us to send and receive data over TCP, while DatagramSockets are employed for UDP.
 
-## C/S Protocols: HTTP
+## [HTTP](HTTP)
+
+Once we know how to send and receive data we need a protocol, namely a set of rules and conventions to structure the communication between the nodes. Indeed, it is not sufficient for the initiator to send the data, such data have to be understood by the responder. Similarly, the initiator needs to understand the possible answer provided by the responder. This is roughly the purpose of a protocol, namely the specification of the interactions between the communicating entities.  
+
+Among the protocols at application layer, we will focus on [HTTP](HTTP), the main protocol for the World Wide Web. This is a classical example of a Client/Server. The Client initiate the communication requesting a service to the Server that reply granting/denying access to the requested service. In HTTP the requested service is usually related to the management of a resource identified by an URL.
+
+![](img/http.jpg)
 
 ## Application Server: [NodejS](https://nodejs.org/en/)
 
