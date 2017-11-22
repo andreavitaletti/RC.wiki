@@ -51,6 +51,10 @@ OAuth is an open standard for access delegation, commonly used as a way for Inte
 Oauth and Password
 -->
 
+## [Web Sockets](Web-Sockets)
+
+The HTML5 WebSockets specification defines an API that enables web pages to use the WebSockets protocol for two-way communication with a remote host. It introduces the WebSocket interface and defines a full-duplex communication channel that operates through a single socket over the Web.
+
 ## [Messaging](Messaging)
 
 HTTP is inherently synchronous: the client make a request and waits for the answer. In many cases, we need asynchronous communications, and this is exactly the purpose of AMQP. The Advanced Message Queuing Protocol (AMQP) is an open standard application layer protocol for message-oriented middleware.
