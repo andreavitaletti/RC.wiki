@@ -22,7 +22,7 @@ Among the protocols at application layer, we will focus on [HTTP](HTTP), the mai
 ![](img/http.jpg)
 --> 
 
-## [Application Server](Application_Server)
+## [Application Server](Application-Server)
 
 Now that we now how to properly communicate with the HTTP protocol, we need a server capable to elaborate "complex" replies to HTTP requests, possibly interacting with local or remote resource. The tool in charge of elaborating such replies is the Application Server.
 
@@ -41,7 +41,7 @@ Representational state transfer (REST) or RESTful web services are a way of prov
 : [Express](https://expressjs.com/)
 -->
 
-## [Authentication and Authorization](Authentication_and_Authorization)
+## [Authentication and Authorization](Authentication-and-Authorization)
 
 REST is a convenient way to access resources over the Internet, but a fundamental question arises: who should be able to access? 
 
@@ -94,7 +94,7 @@ Kafka
 -->
 
 
-## [Beyond C/S](Beyond_C/S)
+## [Beyond C/S](Beyond-C/S)
 <!-- P2P, Blockchain, Web 3.0, Tor -->
 Up to now, we considered Client Server architecture. However, there are a number of other options. Peer-to-peer (P2P) computing or networking is a distributed application architecture that partitions tasks or workloads between peers. Peers are equally privileged, equipotent participants in the application. They are said to form a peer-to-peer network of nodes.
 Peers make a portion of their resources, such as processing power, disk storage or network bandwidth, directly available to other network participants, without the need for central coordination by servers or stable hosts.[1] Peers are both suppliers and consumers of resources, in contrast to the traditional client-server model in which the consumption and supply of resources is divided.
