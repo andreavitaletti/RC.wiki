@@ -2,7 +2,7 @@ The purpose of this material is to provide a step-by-step overview of some of th
 
 Notice that we do not want to re-invent the wheel, so whenever possible we will use material on the Internet and we'll try to promptly credit it. If we are missing some credit, please let us know.
 
-## [Sockets](Socket)
+## [Sockets](Socket-and-HTTP)
 
 The first step to build a network application is the ability to establish a communication between two nodes. The endpoints of such communications are [sockets](Socket) and are used
 
@@ -13,7 +13,7 @@ The first step to build a network application is the ability to establish a comm
 
 Sockets allow us to send and receive data over TCP, while DatagramSockets are employed for UDP.
 
-## [HTTP](Socket)
+## [HTTP](Socket-and-HTTP)
 
 Once we know how to send and receive data we need a protocol, namely a set of rules and conventions to structure the communication between the nodes. Indeed, it is not sufficient for the initiator to send the data, such data have to be understood by the responder. Similarly, the initiator needs to understand the possible answer provided by the responder. This is roughly the purpose of a protocol, namely the specification of the interactions between the communicating entities.  
 
