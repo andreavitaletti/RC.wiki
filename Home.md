@@ -13,7 +13,7 @@ The first step to build a network application is the ability to establish a comm
 
 Sockets allow us to send and receive data over TCP, while DatagramSockets are employed for UDP.
 
-## [HTTP](HTTP)
+## [HTTP](Socket)
 
 Once we know how to send and receive data we need a protocol, namely a set of rules and conventions to structure the communication between the nodes. Indeed, it is not sufficient for the initiator to send the data, such data have to be understood by the responder. Similarly, the initiator needs to understand the possible answer provided by the responder. This is roughly the purpose of a protocol, namely the specification of the interactions between the communicating entities.  
 
