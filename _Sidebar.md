@@ -1,5 +1,5 @@
 # TOC
-* [[home]]
+* [[Home]]
 * [[Socket-and-HTTP]]
 * [[Application-Server]]
 * [[REST]]
