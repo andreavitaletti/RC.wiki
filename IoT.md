@@ -1,3 +1,43 @@
+The following picture from [here](https://www.i-scoop.eu/internet-of-things-guide/) well depicts the IoT
+
+![](img/iot_01.png)
+ 
+There number of possible IoT applications is constantly growing and now covers a number of applications domains. 
+
+![](img/iot_02.png)
+![](img/iot_03.png)
+
+The real value of the IoT comes from the connectivity
+
+![](img/iot_03.png)
+![](img/iot_04.png)
+
+that allows things to deliver and share their sensed data to distill intelligence
+
+![](img/iot_05.png)
+
+[But why now](https://blog.networks.nokia.com/iot/2016/03/21/moores-law-metcalfes-law-iot/)
+
+![](img/iot_06.png)
+
+A reference model for the IoT is shown in the following picture
+
+![](img/iot_07.png)
+
+The value is on the data
+
+![](img/iot_08.png)
+![](img/iot_09.png)
+
+A rich an heterogeneous ecosystem
+
+![](img/iot_10.png)
+
+A good introduction to MQTT is [here](https://www.slideshare.net/paolopat/mqtt-iot-protocols-comparison) while COAP is [here](http://coap.technology/)
+
+
+
+
 [Thingsboard](https://thingsboard.io/) is an open source IoT platform. It can be installed on docker following the  instruction available [here](https://thingsboard.io/docs/user-guide/install/docker/).
 
 I like Thingsboard because is well designed and natively support mqtt and coap. 
