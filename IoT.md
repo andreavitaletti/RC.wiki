@@ -9,7 +9,6 @@ There number of possible IoT applications is constantly growing and now covers a
 
 The real value of the IoT comes from the connectivity
 
-![](img/iot_03.png)
 ![](img/iot_04.png)
 
 that allows things to deliver and share their sensed data to distill intelligence
@@ -33,9 +32,9 @@ A rich an heterogeneous ecosystem
 
 ![](img/iot_10.png)
 
+IoT devices are resource constrained and require specific protocols that take into consideration such limits. Among the most relevant one there are: MQTT and COAP.
+
 A good introduction to MQTT is [here](https://www.slideshare.net/paolopat/mqtt-iot-protocols-comparison) while COAP is [here](http://coap.technology/)
-
-
 
 
 [Thingsboard](https://thingsboard.io/) is an open source IoT platform. It can be installed on docker following the  instruction available [here](https://thingsboard.io/docs/user-guide/install/docker/).
