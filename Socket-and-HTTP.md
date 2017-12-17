@@ -38,8 +38,13 @@ Docker implements a containerization solution, namely allows the existence of mu
 [NGINX PHP on DOCKER](https://hub.docker.com/r/richarvey/nginx-php-fpm/)
 
 ```
-# Everything you will put into <a local directory in the host> will be mapped into /var/www/html
-sudo docker run -p 80:80 -v '<a local directory in the host>':/var/www/html -d richarvey/nginx-php-fpm
+# Everything you will put into <<a local directory in the host> will be mapped into /var/www/html
+sudo docker run -p 80:80 -v '<<a local directory in the host>':/var/www/html -d richarvey/nginx-php-fpm
+
+# Assuming you are using the code/Socket and HTTP/test dir in our git code
+
+sudo docker run -p 80:80 -v /Socket and HTTP/test:/var/www/html -d richarvey/nginx-php-fpm
+
 
 docker ps
 docker inspect fac0e279e9a4
@@ -48,18 +53,15 @@ sudo docker exec -i -t fac0e279e9a4 /bin/bash
 ```
 
 1. http://localhost/index.html
-2. http://localhost/index.html 
-3. ```mv index.html index1.html``` http://localhost/index.html 
+2. ```mv index.html index1.html``` 
+3. http://localhost/index.html 
 4. http://localhost/index.php
-5. http://localhost/index.php
-6. http://localhost/post_form.html
-7. http://localhost/get.php?name=pippo&email=pluto
+5. http://localhost/post_form.html
+6. http://localhost/get.php?name=pippo&email=pluto
 
 ```
 telnet localhost 80
 
-GET /index.html HTTP/1.1 \r\n
-Host: localhost \r\n
-\r\n
+GET /index.html HTTP/1.0
 ```
-
+Remin double \r\n\r\n to conclude the http request
