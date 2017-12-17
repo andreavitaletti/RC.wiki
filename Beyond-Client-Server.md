@@ -18,4 +18,4 @@ More in line with the content of this material we embrace the following vision p
 
 Blockchain enables unmediated transactions, through the trustful nature of the blockchain. It's the read-write-own web. You can own and participate in owning the protocol. It's both peer to peer and machine to machine. And it's applicable to people, companies - and autonomous entities.
 
-A good introduction to bitcoin is [here](http://www.imponderablethings.com/2013/07/how-bitcoin-works-under-hood.html)
+A good introduction to blockchain - even if focused on bitcoin - is [here](http://www.imponderablethings.com/2013/07/how-bitcoin-works-under-hood.html)
