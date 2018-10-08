@@ -28,40 +28,20 @@ Our first goal is to implement a basic Web Server over sockets capable to intera
 
 As a Web server we use [NGINX](https://www.nginx.com/resources/wiki/), a free, open-source, high-performance HTTP server, supporting the [PHP](http://php.net/) server scripting language.
 
-In most of the experiments, we will setup a convenient experimental environment employing [docker](https://www.docker.com/)
+In most of the experiments, we will setup a convenient experimental environment employing [docker](https://www.docker.com/) see [[Tools]] for further details
 
-![](img/docker.jpg)
+[https://hub.docker.com/_/nginx/](https://hub.docker.com/_/nginx/)
 
-Docker implements a containerization solution, namely allows the existence of multiple isolated user-space instances named containers providing all the necessary visualized infrastructure to run a specific application and/or service.
+``` docker run --name ngix4RC -d nginx ```
 
+``` docker ps ```
 
-[NGINX PHP on DOCKER](https://hub.docker.com/r/richarvey/nginx-php-fpm/)
+Note that the service is running but cannot be accessed from the host
 
-```
-# Everything you will put into <<a local directory in the host> will be mapped into /var/www/html
-sudo docker run -p 80:80 -v '<<a local directory in the host>':/var/www/html -d richarvey/nginx-php-fpm
+``` docker run --name ngix4RC -p 8080:80 -v '/home/andrea/Documents/University/Didattica/RC2018/docker/1. Simple Web Server/some/content':/usr/share/nginx/html:ro -d nginx ```
 
-# Assuming you are using the code/Socket and HTTP/test dir in our git code
+```sudo docker exec -i -t ....... /bin/bash```
 
-sudo docker run -p 80:80 -v /Socket and HTTP/test:/var/www/html -d richarvey/nginx-php-fpm
+```docker build -t some-content-nginx .```
 
-
-docker ps
-docker inspect fac0e279e9a4
-
-sudo docker exec -i -t fac0e279e9a4 /bin/bash
-```
-
-1. http://localhost/index.html
-2. ```mv index.html index1.html``` 
-3. http://localhost/index.html 
-4. http://localhost/index.php
-5. http://localhost/post_form.html
-6. http://localhost/get.php?name=pippo&email=pluto
-
-```
-telnet localhost 80
-
-GET /index.html HTTP/1.0
-```
-Remin double \r\n\r\n to conclude the http request
+```docker run --name some-nginx -d -p 8080:80 some-content-nginx```
