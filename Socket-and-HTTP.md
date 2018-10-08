@@ -30,7 +30,7 @@ As a Web server we use [NGINX](https://www.nginx.com/resources/wiki/), a free, o
 
 In most of the experiments, we will setup a convenient experimental environment employing [docker](https://www.docker.com/) see [[Tools]] for further details
 
-[https://hub.docker.com/_/nginx/](https://hub.docker.com/_/nginx/)
+[NGINX sul Docker Hub](https://hub.docker.com/_/nginx/)
 
 ``` docker run --name ngix4RC -d nginx ```
 
