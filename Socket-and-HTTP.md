@@ -45,7 +45,9 @@ docker run --name ngix4RC -p 8080:80
 -d nginx
 ```
 
-Now if put in you browser the localhost:8080 you can finally access the content in `/usr/share/nginx/html`. 
+Now if put in your browser the localhost:8080 you can finally access the content in `/usr/share/nginx/html`. 
+
+![](img/simple.jpg)
 
 If you need a shell to open a shell in the container, get the container id by `docker ps`  and then 
 
