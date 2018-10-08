@@ -1,4 +1,3 @@
-### Sockets and HTTP
 
 All you need to know on sockets and communication can be found in the Java Tutorial on 
 [What Is a Socket?](https://docs.oracle.com/javase/tutorial/networking/sockets/definition.html)
@@ -181,5 +180,111 @@ public class SimpleWebServer {
 }
 
 ```
+### Handling the POST
+
+In order to handle a POST in an interesting scenario we need an application server [Application-Server]
+
+>Docker creates isolated machine (container). Each container contains only one process (Apache or Mysql or another); And Dockerfile defines how to build a image.
+>Docker compose allows run, links and configure the bunch of containers together. 
+[ref](http://v0cdocker.blogspot.com/2017/11/docker-compose-vs-dockerfile.html)
+
+We will use the following docker.compose.yml
+
+```
+version: "2"
+services:
+  node1:
+    image: "node:8"
+    user: "node"
+    working_dir: /home/node/app
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - /home/andrea/Documents/University/Didattica/RC2018/docker/2.Node:/home/node/app
+    ports:
+      - "8081:8081"
+    expose:
+      - 8081
+    command: "npm start"
+  node2:
+    image: "node:8"
+    user: "node"
+    working_dir: /home/node/app
+    environment:
+      - NODE_ENV=production
+    volumes:
+      - /home/andrea/Documents/University/Didattica/RC2018/docker/2.Node:/home/node/app
+    ports:
+      - "8082:8081"
+    expose:
+      - 8081
+    command: "npm start"
+```
+
+To run the container simply digit `docker-compose up`
+
+and you will run the following server on port 8081 and 8082 of localhost both mapped into port 8081 on the containers.
+
+```javascript
+var http = require('http');
+var fs = require('fs');
+
+var server = http.createServer(function (req, res) {
+
+    if (req.method === "GET") {
+        res.writeHead(200, { "Content-Type": "text/html" });
+        fs.createReadStream("form.html", "UTF-8").pipe(res);
+    } else if (req.method === "POST") {
+    
+        var body = "";
+        req.on("data", function (chunk) {
+            body += chunk;
+        });
+
+        req.on("end", function(){
+            res.writeHead(200, { "Content-Type": "text/html" });
+            res.end(body);
+        });
+    }
+
+}).listen(8081);
+```
+
+As you can image the else statement manages POST requests. Now you can access the app at localhost:8081 and you first go to the GET 
+
+![](img/get1.jpg)
+
+the one you fill-up the form and submit you go to the POST that is econded in the form.html
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/" method="POST">
+        <label>Name: </label>
+        <input type="text" name="dname" value="" /><br />
+        <label>Email: </label>
+        <input type="text" name="demail" value="" /><br />
+        <label>Address: </label>
+        <input type="text" name="daddress" value="" /><br />
+        <button>submit</button>
+    </form>
+</body>
+</html>
+
+```
+and you get the following result 
+
+![](img/post1.jpg)
+
+As usual you can inspect the whole flow with wireshark.
+
+![](img/wire1.jpg)
 
 
