@@ -36,7 +36,8 @@ In most of the experiments, we will setup a convenient experimental environment 
 
 ``` docker ps ``` lists all the running images
 
-Note that the service is running but cannot be accessed from the host. The following script allows us to map the folder in the host machine `/home/andrea/Documents/University/Didattica/RC2018/docker/1. Simple Web Server/some/content` into the folder in the container `/usr/share/nginx/html` and to **map** the port 80 in the container to the port 8080 of the host.
+Note that the service is running but cannot be accessed from the host. The following script allows us to map the folder in the host machine 
+`/home/andrea/Documents/University/Didattica/RC2018/docker/1. Simple Web Server/some/content` into the folder in the container `/usr/share/nginx/html` and to **map** the port 80 in the container to the port 8080 of the host.
 
 ``` docker run --name ngix4RC -p 8080:80 -v '/home/andrea/Documents/University/Didattica/RC2018/docker/1. Simple Web Server/some/content':/usr/share/nginx/html:ro -d nginx ```
 
